@@ -1,0 +1,8 @@
+{
+  "name": "Resume Analyzer",
+  "description": "An AI-powered applicant tracking system (ATS) optimizer that parses resumes and reviews compatibility against job requirements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
